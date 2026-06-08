@@ -6,16 +6,24 @@
     <title>Exercicio PHP curso video</title>
 </head>
 <body>
+    <div>
     <?php
-    <form methord="get" action="02 idade.php">
-        Nome:<input type="text" name = "nome"/><br/>
-        Ano de Nascimento: <input type = "number" name= "ano"/><br/>
-        <fieldset><legend>Sexo</legend>
-        <input type = "radio" name ="sexo" id = "fem"/>
-        <label for = "fem"> feminino</label>
-</fieldset><br/>
-<input type = "submit" value = "ENVIAR"/>
-</form>
-?>
+    $nome = isset($_GET["nome"])?;$_GET["nome"]:"[não informado]";
+    $ano = isset($_GET["ano"])?;$_GET["ano"]:0;
+    $sexo= isset($_GET["sexo"])?;$_GET["sexo"]:"[sem sexo]";
+    echo "$nome e $sexo e tem $idade anos.";
+    <form method="get" action = "02 idade.php">
+    Nome:<input type="text" name="nome"/><br>
+    Ano de Nascimento : <input type = "number" name = "ano"/><br>
+     <fieldset<> <legend>Sexo</legend>
+    <input type = "radio" name ="sexo" id ="masc" value ="homem" <checked/>
+    <label for="masc">Masculino</label><br/>
+    <input type = "radio" name ="sexo" id ="fem" value ="mulher"/>
+    <label for ="fem">femenino</label>
+    </fieldset>
+    <input type = "submit" value = "Enviar"/>
+<a href = "02 exercicio.html"> VOlTAR</a>
+</div>
+
 </body>
 </html>
